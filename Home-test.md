@@ -1,5 +1,5 @@
 testwiki
-* [https://github.com/Kilcider/test-project/wiki/Home-test#subject1] asd
+* [testlink1](https://github.com/Kilcider/test-project/wiki/Home-test#subject1)
 * hyperlink2
 
 [er](asdf)
