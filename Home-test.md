@@ -1,5 +1,5 @@
 testwiki
-* [hyperlink1](# subject1)
+* [hyperlink1]https://github.com/Kilcider/test-project/wiki/Home-test#subject1
 * hyperlink2
 
 # subject1
