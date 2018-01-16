@@ -1,6 +1,5 @@
 # Summary
 * Cryptocurrency
-** test
 * Bitcoin
 * Ethereum
 
