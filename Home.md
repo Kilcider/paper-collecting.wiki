@@ -14,7 +14,7 @@
 * [위키피디아(영어)](https://en.wikipedia.org/wiki/Proof-of-stake)
 * [블로그 the loop](https://blog.theloop.co.kr/2017/06/01/%EC%9E%91%EC%97%85%EC%A6%9D%EB%AA%85pow-proof-of-work%EA%B3%BC-%EC%A7%80%EB%B6%84%EC%A6%9D%EB%AA%85pos-proof-of-stake/)
 
-### pop (Proof-of-space)
+### pos (Proof-of-space)
 * [위키피디아(영어)](https://en.wikipedia.org/wiki/Proof-of-space)
 
 
