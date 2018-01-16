@@ -26,6 +26,7 @@
 ## 관련 사이트
 ### 개념해설
 * the loop : 데일리 금융그룹 자회사, 블록체인 개발 [링크](https://blog.theloop.co.kr/)
+* easyblockchain : 스팀잇 게시 중 [링크](https://steemit.com/@easyblockchain)
 
 ### 거래소, 사업자
 
